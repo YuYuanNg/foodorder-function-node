@@ -1,0 +1,28 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "WEBSITE_SLOT_NAME": "Production",
+    "FUNCTIONS_EXTENSION_VERSION": "~4",
+    "ScmType": "GitHubAction",
+    "WEBSITE_AUTH_ENABLED": "False",
+    "WEBSITE_RUN_FROM_PACKAGE": "1",
+    "APPLICATIONINSIGHTS_CONNECTION_STRING": "InstrumentationKey=81225b5c-0029-4bbe-b3ec-a59c9a9db04e;IngestionEndpoint=https://southeastasia-1.in.applicationinsights.azure.com/;LiveEndpoint=https://southeastasia.livediagnostics.monitor.azure.com/;ApplicationId=284e6750-e9fb-4342-89fc-53ed5f29ea2e",
+    "AzureWebJobs.OrderTrigger.Disabled": "0",
+    "WEBSITE_NODE_DEFAULT_VERSION": "22.17.1",
+    "WEBSITE_CONTENTAZUREFILECONNECTIONSTRING": "DefaultEndpointsProtocol=https;AccountName=rgfoodorderapp9282;AccountKey=XEdB7LCRJoJGzOsw2jdmBQfj+eK142BxGnrpoxwQufZLm72ASw2o/V+xwYAWzyGUUujFWlV4NpyZ+AStseJvAQ==;EndpointSuffix=core.windows.net",
+    "WEBSITE_CONTENTSHARE": "foodorder-function-nodea115",
+    "WEBSITE_DEFAULT_HOSTNAME": "foodorder-function-node-gjhnhtapgnd9g0fq.southeastasia-01.azurewebsites.net",
+    "WEBSITE_ENABLE_SYNC_UPDATE_SITE": "true",
+    "AzureWebJobsStorage": "DefaultEndpointsProtocol=https;AccountName=rgfoodorderapp9282;AccountKey=XEdB7LCRJoJGzOsw2jdmBQfj+eK142BxGnrpoxwQufZLm72ASw2o/V+xwYAWzyGUUujFWlV4NpyZ+AStseJvAQ==;EndpointSuffix=core.windows.net",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "WEBSITE_SITE_NAME": "foodorder-function-node",
+    "AZURE_CLIENT_ID": "your-client-id-here",
+    "AZURE_TENANT_ID": "your-tenant-id-here", 
+    "AZURE_CLIENT_SECRET": "your-client-secret-here",
+    "REDIRECT_URI": "http://localhost:3000/auth/callback",
+    "CosmosDBConnection": "your-cosmos-db-connection-string-here",
+    "JWT_SECRET": "your-jwt-secret-here",
+    "LOGIC_APP_NOTIFICATION_URL": "your-logic-app-webhook-url-here",
+    "ADMIN_API_KEY": "your-secure-admin-api-key-here"
+  }
+}
